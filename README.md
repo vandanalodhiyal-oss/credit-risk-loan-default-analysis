@@ -17,6 +17,15 @@ An end-to-end credit risk analytics project evaluating **25,000 retail loan appl
 2. **Borrower Risk:** Debt burden (`FOIR %`) and loan ticket analysis across income brackets, age groups, CIBIL tiers, and employment types.
 3. **Watchlist:** Granular audit table with conditional status alerts (`Default` in red, `Paid` in green) and actionable recovery insights.
 
+### 1. Executive Overview
+![Overview Page](overview.jpeg)
+
+### 2. Borrower Risk & Debt Behavior
+![Borrower Risk Page](borrower_risk.jpeg)
+
+### 3. High-Risk Watchlist
+![Watchlist Page](watchlist.jpeg)
+
 ## Business Recommendations
 1. **Mandatory Collateral for CIBIL < 680:** Require security/collateral for Subprime and High-Risk applicants to contain ~77% of default volume.
 2. **Strict FOIR < 45% Cap:** Reject or cap loan amounts if existing + new EMI obligations exceed 45% of monthly income.
